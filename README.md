@@ -1,5 +1,7 @@
 # FreeNexaNode
 
+🎬 **视频教程**:[0元白嫖亚马逊服务器!24X7在线,不用绑卡无需实名,纯小白一键自建个人专属高速VPN,55节点｜NexaCloud保姆级教程](https://www.youtube.com/watch?v=PDnS148dGQY)
+
 在 [NexaCloud](https://nexaclouds.online/) 免费容器上跑一个自己的 VLESS + WebSocket 节点:Node 外壳发订阅、转发连接,流量由官方 Xray-core 内核处理。
 
 ## 免费额度(NexaCloud 官方,2026-12 核对)
